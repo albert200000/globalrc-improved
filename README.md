@@ -1,4 +1,4 @@
-# README — GNU GLOBAL `.globalrc`
+# globalrc improved
 
 Configuration for [GNU GLOBAL](https://www.gnu.org/software/global/) with plug-in parsers, ordered for accurate multi-language tagging.
 
